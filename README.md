@@ -1,0 +1,2 @@
+# MacTermPrivacyPolicy
+MacTerm
